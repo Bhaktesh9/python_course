@@ -7,4 +7,5 @@ last_char = Name[-1]
 length_of_name = len(Name)
 print("First character:", first_char)
 print("Last character:", last_char)
-print("Length of name:", length_of_name)    
+print("Length of name:", length_of_name) 
+

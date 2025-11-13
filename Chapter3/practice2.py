@@ -7,4 +7,4 @@ middle = len(color)//2
 middle_chars = color[middle-1:middle+2]
 last = color[-2:]
 print("Middle 3 characters:", middle_chars)
-print("Last 2 characters:", last)
+print("Last 2gree characters:", last)
