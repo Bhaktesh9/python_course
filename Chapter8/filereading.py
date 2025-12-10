@@ -1,0 +1,15 @@
+with open("Chapter8/newfile.txt", "r") as f:
+    # line1 = f.readline()
+    # line2 = f.readline()
+    # line3 = f.readline() 
+    # line4 = f.readline()
+    # line5 = f.readline()   
+    # line6 = f.readline()
+    # print("First line:", line1)
+    # print("Second line:", line2)
+    # print("Third line:", line3)
+    # print("Fourth line:", line4)
+    # print("Fifth line:", line5)
+    # print("Sixth line:", line6) Empty string if no more lines
+    readlines = f.readlines()
+    print(readlines)
